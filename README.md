@@ -49,7 +49,7 @@ Each project is a standalone exercise focusing on core C++ skills, such as class
 8. **Cpp08 – Containers and Iterators I**
    - Basic introduction to containers and iterators.
 
-10. **ex09 – Containers and Iterators II**
+10. **Cpp09 – Containers and Iterators II**
    - Advanced use of containers and iterators.
    - Map, Stack, Vector Deque.
    - Developing more complex algorithms with iterators.
