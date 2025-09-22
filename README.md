@@ -54,6 +54,7 @@ Each project is a standalone exercise focusing on core C++ skills, such as class
    - Map, Stack, Vector Deque.
    - Developing more complex algorithms with iterators.
 
+---
 ## Requirements
 
 - **C++98** standard: All projects are written in C++98 to reinforce fundamental concepts and ensure portability.  
